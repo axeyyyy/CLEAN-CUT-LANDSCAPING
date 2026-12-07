@@ -1,0 +1,1228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="A website concept for Clean Cut Landscaping in Los Angeles.">
+    <meta name="keywords" content="landscaping Los Angeles, lawn care, garden maintenance, hedge trimming, yard cleanup, landscaping services">
+    <meta name="author" content="Clean Cut Landscaping">
+
+    <!-- Open Graph Tags for Social Media -->
+    <meta property="og:title" content="Clean Cut Landscaping - Professional Landscaping in Los Angeles">
+    <meta property="og:description" content="Thoughtful landscaping. Beautiful outdoor spaces. Request an estimate for your yard today.">
+    <meta property="og:type" content="business">
+    <meta property="og:url" content="">
+    <meta property="og:image" content="images/garden-hero.jpg">
+
+    <!-- Page Title -->
+    <title>Clean Cut Landscaping | Website Concept</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* =========================================
+           GLOBAL STYLES AND CSS VARIABLES
+           ========================================= */
+
+        :root {
+            /* Color Palette */
+            --forest-green: #294638;
+            --sage: #8FA398;
+            --charcoal: #242B26;
+            --warm-white: #F8F7F2;
+            --cream: #F1F2EC;
+            --muted-gold: #9B896A;
+            --soft-border: rgba(45, 90, 61, 0.15);
+
+            /* Lighter versions for hover states */
+            --forest-green-light: #3E742E;
+            --sage-light: #9FB5A8;
+
+            /* Typography */
+            --font-serif: "Cormorant Garamond", Georgia, serif;
+            --font-sans: "DM Sans", Arial, sans-serif;
+
+            /* Spacing */
+            --container-width: 1200px;
+            --spacing-sm: 16px;
+            --spacing-md: 32px;
+            --spacing-lg: 48px;
+            --spacing-xl: 80px;
+            --spacing-xxl: 120px;
+
+            /* Transition speeds */
+            --transition-fast: 0.2s ease;
+            --transition-medium: 0.4s ease;
+        }
+
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--cream);
+            color: var(--charcoal);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+        }
+
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 var(--spacing-md);
+        }
+
+        /* =========================================
+           TYPOGRAPHY CLASSES
+           ========================================= */
+
+        .eyebrow {
+            color: var(--muted-gold);
+            font-size: 0.69rem;
+            font-weight: 700;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .display-heading {
+            font-family: var(--font-serif);
+            color: var(--charcoal);
+            font-size: clamp(3rem, 5vw, 5rem);
+            font-weight: 400;
+            line-height: 1.1;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .section-heading {
+            font-family: var(--font-serif);
+            color: var(--charcoal);
+            font-size: clamp(2rem, 3.5vw, 3.5rem);
+            font-weight: 400;
+            line-height: 1.2;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .body-copy {
+            color: var(--charcoal);
+            font-size: 1rem;
+            line-height: 1.8;
+            max-width: 600px;
+        }
+
+        /* =========================================
+           BUTTON STYLES
+           ========================================= */
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 52px;
+            padding: 0 32px;
+            font-family: var(--font-sans);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            border: none;
+            cursor: pointer;
+            transition: all var(--transition-fast);
+        }
+
+        .btn-primary {
+            background-color: var(--forest-green);
+            color: var(--cream);
+            border: 1px solid var(--forest-green);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--forest-green-light);
+            border-color: var(--forest-green-light);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--forest-green);
+            border: 1px solid var(--forest-green);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--forest-green);
+            color: var(--cream);
+        }
+
+        /* =========================================
+           NAVIGATION
+           ========================================= */
+
+        .topline {
+            padding: 12px 0;
+            background-color: var(--charcoal);
+            color: var(--cream);
+            font-size: 0.65rem;
+            font-weight: 500;
+            letter-spacing: 0.2em;
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background-color: rgba(250, 248, 245, 0.95);
+            border-bottom: 1px solid var(--soft-border);
+            padding: 20px 0;
+            transition: all var(--transition-medium);
+        }
+
+        .site-header.scrolled {
+            background-color: rgba(255, 255, 255, 0.98);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .nav-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .logo {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--charcoal);
+            letter-spacing: -0.02em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+        }
+
+        .nav-links a {
+            font-family: var(--font-sans);
+            font-size: 0.68rem;
+            font-weight: 600;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--charcoal);
+            opacity: 0.7;
+            transition: opacity var(--transition-fast);
+        }
+
+        .nav-links a:hover {
+            opacity: 1;
+        }
+
+        .nav-links a.active {
+            opacity: 1;
+            border-bottom: 2px solid var(--muted-gold);
+            padding-bottom: 2px;
+        }
+
+        .btn-header {
+            display: none;
+        }
+
+        .menu-toggle {
+            display: none;
+            width: 44px;
+            height: 44px;
+            align-items: center;
+            justify-content: center;
+            background-color: var(--cream);
+            border: 1px solid rgba(0, 0, 0, 0.15);
+            cursor: pointer;
+        }
+
+        .menu-toggle span,
+        .menu-toggle span::before,
+        .menu-toggle span::after {
+            display: block;
+            width: 18px;
+            height: 2px;
+            background-color: var(--charcoal);
+            transition: all var(--transition-fast);
+        }
+
+        .menu-toggle.active span {
+            background-color: transparent;
+        }
+
+        .menu-toggle.active span::before {
+            transform: rotate(45deg);
+            top: 0;
+        }
+
+        .menu-toggle.active span::after {
+            transform: rotate(-45deg);
+            bottom: 0;
+        }
+
+        .mobile-nav {
+            display: none;
+            position: fixed;
+            top: 88px;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: var(--cream);
+            z-index: 99;
+            flex-direction: column;
+            padding: 60px 40px;
+            transform: translateX(100%);
+            transition: transform var(--transition-medium);
+        }
+
+        .mobile-nav.active {
+            transform: translateX(0);
+        }
+
+        .mobile-nav a {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            color: var(--charcoal);
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .mobile-nav .btn-primary {
+            margin-top: 20px;
+            width: 100%;
+        }
+
+        /* =========================================
+           HERO SECTION
+           ========================================= */
+
+        .hero {
+            position: relative;
+            min-height: calc(100vh - 88px);
+            overflow: hidden;
+            background-color: var(--warm-white);
+        }
+
+        .hero-inner {
+            display: grid;
+            grid-template-columns: 1.3fr 1fr;
+            align-items: center;
+            min-height: calc(100vh - 88px);
+            padding: clamp(40px, 5vw, 80px) var(--spacing-md);
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to right, rgba(245, 240, 235, 0.95) 0%, rgba(245, 240, 235, 0.85) 50%, rgba(245, 240, 235, 0) 100%);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            padding-right: 60px;
+        }
+
+        .hero-content .eyebrow {
+            color: var(--muted-gold);
+        }
+
+        .hero-content .display-heading {
+            margin-bottom: 24px;
+        }
+
+        .hero-content .body-copy {
+            color: var(--charcoal);
+            font-size: 1.05rem;
+            margin-bottom: 40px;
+            max-width: 550px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .hero-image {
+            position: relative;
+            z-index: 2;
+            height: 100%;
+            min-height: 600px;
+            overflow: hidden;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center bottom;
+        }
+
+        /* =========================================
+           SERVICES SECTION
+           ========================================= */
+
+        .services {
+            padding: var(--spacing-xxl) 0;
+            background-color: var(--cream);
+        }
+
+        .services-header {
+            text-align: center;
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .services-header .eyebrow {
+            display: inline-block;
+        }
+
+        .services-header .display-heading {
+            display: block;
+            margin-top: 16px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 32px;
+        }
+
+        .service-card {
+            border: 1px solid var(--soft-border);
+            padding: var(--spacing-md);
+            transition: all var(--transition-medium);
+        }
+
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(45, 90, 61, 0.12);
+        }
+
+        .service-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.5rem;
+            color: var(--charcoal);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .service-card p {
+            color: var(--charcoal);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* =========================================
+           WHY CHOOSE US
+           ========================================= */
+
+        .why-choose-us {
+            padding: var(--spacing-xxl) 0;
+            background-color: var(--warm-white);
+        }
+
+        .why-choose-inner {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .why-choose-content .display-heading {
+            margin-bottom: 24px;
+        }
+
+        .why-choose-content .body-copy {
+            margin-bottom: 32px;
+        }
+
+        .features-list {
+            display: grid;
+            gap: 20px;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+        }
+
+        .feature-bullet {
+            flex-shrink: 0;
+            width: 12px;
+            height: 12px;
+            background-color: var(--forest-green);
+            border-radius: 50%;
+            margin-top: 4px;
+        }
+
+        .feature-text {
+            color: var(--charcoal);
+            font-size: 1rem;
+        }
+
+        /* =========================================
+           GALLERY SECTION
+           ========================================= */
+
+        .gallery {
+            padding: var(--spacing-xxl) 0;
+            background-color: var(--cream);
+        }
+
+        .gallery-header {
+            text-align: center;
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .gallery-header .eyebrow {
+            display: inline-block;
+        }
+
+        .gallery-header .display-heading {
+            display: block;
+            margin-top: 16px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            grid-auto-rows: 250px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            background-color: var(--charcoal);
+        }
+
+        .gallery-item:nth-child(1) {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+
+        .gallery-item:nth-child(2),
+        .gallery-item:nth-child(3),
+        .gallery-item:nth-child(5) {
+            grid-column: span 1;
+            grid-row: span 1;
+        }
+
+        .gallery-item:nth-child(4),
+        .gallery-item:nth-child(6) {
+            grid-column: span 1;
+            grid-row: span 2;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform var(--transition-medium);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        /* =========================================
+           REVIEWS SECTION
+           ========================================= */
+
+        .reviews {
+            padding: var(--spacing-xxl) var(--spacing-xl);
+            background-color: var(--charcoal);
+            color: var(--cream);
+            text-align: center;
+        }
+
+        .reviews-header {
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .reviews-header .eyebrow {
+            color: var(--muted-gold);
+            display: inline-block;
+        }
+
+        .reviews-header .display-heading {
+            display: block;
+            color: var(--cream);
+            margin-top: 16px;
+        }
+
+        .rating-display {
+            display: inline-flex;
+            align-items: center;
+            gap: 24px;
+            background-color: var(--forest-green);
+            padding: 40px 60px;
+            border-radius: 4px;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .rating-score {
+            font-family: var(--font-serif);
+            font-size: 4rem;
+            font-weight: 400;
+            color: var(--muted-gold);
+        }
+
+        .rating-label {
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .review-summary {
+            max-width: 700px;
+            margin: 0 auto;
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 1rem;
+            line-height: 1.8;
+        }
+
+        /* =========================================
+           CONTACT SECTION
+           ========================================= */
+
+        .contact {
+            padding: var(--spacing-xxl) 0;
+            background-color: var(--cream);
+        }
+
+        .contact-inner {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .contact-info {
+            padding-right: 40px;
+        }
+
+        .contact-info .eyebrow {
+            color: var(--muted-gold);
+        }
+
+        .contact-info .display-heading {
+            margin-bottom: 24px;
+        }
+
+        .contact-info .body-copy {
+            margin-bottom: 32px;
+        }
+
+        .contact-details {
+            list-style: none;
+            margin-bottom: 32px;
+        }
+
+        .contact-details li {
+            padding: 16px 0;
+            border-bottom: 1px solid var(--soft-border);
+        }
+
+        .contact-details li:last-child {
+            border-bottom: none;
+        }
+
+        .contact-label {
+            display: block;
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--muted-gold);
+            margin-bottom: 6px;
+        }
+
+        .contact-value {
+            font-size: 1rem;
+            color: var(--charcoal);
+        }
+
+        .contact-form {
+            border: 1px solid var(--soft-border);
+            padding: var(--spacing-lg);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            color: var(--charcoal);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            font-family: var(--font-sans);
+            font-size: 0.95rem;
+            border: 1px solid var(--soft-border);
+            background-color: var(--cream);
+            transition: border-color var(--transition-fast);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--forest-green);
+        }
+
+        .form-group textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        .map-container {
+            height: 500px;
+            background-color: var(--charcoal);
+            overflow: hidden;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            filter: grayscale(75%) sepia(15%) saturate(80%);
+        }
+
+        /* =========================================
+           FOOTER
+           ========================================= */
+
+        .footer {
+            background-color: var(--charcoal);
+            color: rgba(255, 255, 255, 0.65);
+            padding: 48px var(--spacing-md);
+        }
+
+        .footer-inner {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 24px;
+            text-align: center;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 32px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .footer-links a {
+            font-size: 0.68rem;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        .footer-copyright {
+            font-size: 0.7rem;
+        }
+
+        /* =========================================
+           RESPONSIVE DESIGN
+           ========================================= */
+
+        @media (max-width: 900px) {
+            .nav-links {
+                display: none;
+            }
+
+            .btn-header {
+                display: inline-flex;
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+
+            .mobile-nav {
+                display: flex;
+            }
+
+            .hero-inner {
+                grid-template-columns: 1fr;
+                min-height: auto;
+                padding: 60px 24px 80px;
+                text-align: center;
+            }
+
+            .hero-content {
+                padding-right: 0;
+                margin-bottom: 40px;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .why-choose-inner {
+                grid-template-columns: 1fr;
+                gap: 48px;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+                grid-auto-rows: 250px;
+            }
+
+            .gallery-item:nth-child(n) {
+                grid-column: auto;
+                grid-row: auto;
+            }
+
+            .contact-inner {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .contact-info {
+                padding-right: 0;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .map-container {
+                height: 350px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 0 20px;
+            }
+
+            .logo {
+                font-size: 1.5rem;
+            }
+
+            .hero-content .display-heading {
+                font-size: clamp(2.5rem, 12vw, 4rem);
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .rating-display {
+                flex-direction: column;
+                gap: 16px;
+                padding: 32px 24px;
+            }
+
+            .contact-details li {
+                padding: 12px 0;
+            }
+        }
+
+        /* Final design refinement */
+        :root { --soft-border: rgba(36,59,46,.13); }
+        body { background: var(--warm-white); }
+        .topline { background: #24382e; }
+        .site-header { padding: 15px 0; backdrop-filter: blur(14px); }
+        .logo { font-family: var(--font-sans); font-size: 1rem; font-weight: 700; letter-spacing: -.04em; }
+        .logo::before { content:""; display:inline-block; width:25px; height:25px; margin-right:9px; vertical-align:middle; border:1.5px solid var(--forest-green); border-radius:50%; background:linear-gradient(135deg,transparent 45%,var(--forest-green) 46% 52%,transparent 53%); }
+        .nav-links { gap: clamp(16px,2.2vw,30px); }
+        .nav-links a { font-size:.66rem; letter-spacing:.1em; }
+        .btn { min-height:49px; padding:0 25px; font-size:.68rem; letter-spacing:.1em; }
+        .hero { min-height:0; background:var(--warm-white); }
+        .hero-inner { max-width:1440px; min-height:640px; margin:0 auto; grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr); gap:clamp(28px,5vw,72px); padding:72px clamp(24px,5vw,76px); }
+        .hero-overlay { display:none; }
+        .hero-content { padding:0; max-width:610px; }
+        .hero-content .display-heading { font-size:clamp(3.1rem,5.5vw,5.4rem); line-height:1; letter-spacing:-.04em; }
+        .hero-content .body-copy { color:#5b645d; max-width:490px; }
+        .hero-image { min-height:500px; height:min(64vh,640px); border-radius:3px; box-shadow:0 18px 50px rgba(29,43,34,.08); }
+        .hero-image img { object-position:center; }
+        .eyebrow { color:#718271; font-size:.66rem; letter-spacing:.17em; }
+        .services,.gallery { background:#F1F2EC; }
+        .services,.why-choose-us,.gallery,.contact { padding:clamp(76px,9vw,116px) 0; }
+        .services-header,.gallery-header { margin-bottom:50px; }
+        .services-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px; background:var(--soft-border); border:1px solid var(--soft-border); }
+        .service-card { min-height:195px; padding:29px; border:0; background:#F8F8F4; }
+        .service-card:hover { transform:none; box-shadow:inset 0 -3px 0 var(--forest-green); }
+        .service-card h3 { font-size:1.55rem; }
+        .service-card p { color:#68716a; }
+        .why-choose-us { background:#FAFAF7; }
+        .why-choose-inner { gap:clamp(38px,7vw,92px); }
+        .why-choose-image-wrapper { min-height:450px; overflow:hidden; }
+        .why-choose-image { width:100%; height:100%; min-height:450px; object-fit:cover; }
+        .feature-bullet { width:8px; height:8px; margin-top:9px; }
+        .gallery-grid { grid-auto-rows:220px; gap:12px; }
+        .gallery-item img { filter:saturate(.84); }
+        .reviews { padding:clamp(76px,9vw,110px) 24px; background:#263b30; }
+        .reviews-header .display-heading { font-size:clamp(2.5rem,4vw,3.8rem); }
+        .review-summary { color:rgba(255,255,255,.86); }
+        .contact { background:#F1F2EC; }
+        .contact-inner { grid-template-columns:.85fr 1.15fr; gap:clamp(36px,6vw,78px); }
+        .contact-placeholder { padding:30px; border:1px solid var(--soft-border); background:#FAFAF7; color:#606b62; line-height:1.8; }
+        .contact-placeholder strong { display:block; margin-bottom:8px; color:var(--charcoal); }
+        .image-note { margin-top:18px; color:#788078; font-size:.72rem; text-align:center; }
+        .footer { background:#24382e; }
+        .mobile-nav { top:0; padding:108px 32px 40px; }
+        .menu-toggle { position:relative; z-index:101; border-radius:2px; }
+        .menu-toggle span { position:relative; }
+        .menu-toggle span::before,.menu-toggle span::after { content:""; position:absolute; left:0; }
+        .menu-toggle span::before { top:-6px; }
+        .menu-toggle span::after { bottom:-6px; }
+        .demo-note { padding:10px 16px; text-align:center; background:#e7ece5; color:#405747; font-size:.7rem; letter-spacing:.03em; }
+        @media(max-width:900px) {
+            .hero-inner { grid-template-columns:1fr; min-height:0; padding:58px 26px 68px; }
+            .hero-content { text-align:left; margin:0 0 28px; }
+            .hero-content .body-copy { margin-left:0; }
+            .hero-buttons { justify-content:flex-start; }
+            .hero-image { min-height:350px; height:48vw; }
+            .services-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+            .why-choose-inner { grid-template-columns:1fr 1fr; gap:32px; }
+            .why-choose-image-wrapper,.why-choose-image { min-height:360px; }
+            .contact-inner { grid-template-columns:1fr; }
+        }
+        @media(max-width:600px) {
+            .topline { font-size:.57rem; padding:9px 0; }
+            .hero-inner { padding:48px 20px 54px; }
+            .hero-content .display-heading { font-size:clamp(2.75rem,13vw,3.8rem); }
+            .hero-buttons { flex-direction:column; align-items:stretch; gap:11px; }
+            .hero-image { min-height:285px; height:72vw; }
+            .services-grid { grid-template-columns:1fr; }
+            .service-card { min-height:0; padding:24px; }
+            .why-choose-inner { grid-template-columns:1fr; }
+            .why-choose-image-wrapper,.why-choose-image { min-height:290px; }
+            .gallery-grid { grid-template-columns:1fr 1fr; grid-auto-rows:155px; }
+            .gallery-item:nth-child(1) { grid-column:span 2; grid-row:span 1; }
+            .gallery-item:nth-child(n) { grid-row:auto; }
+            .contact-inner { gap:32px; }
+            .contact-placeholder { padding:22px; }
+            .footer-links { gap:16px 22px; }
+        }
+        @media(prefers-reduced-motion:reduce) {
+            *,*::before,*::after { scroll-behavior:auto!important; transition-duration:.01ms!important; }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="demo-note">Independent website concept · Not the official business website</div>
+    <!-- Topline -->
+    <div class="topline">
+        <span>Clean Cut Landscaping</span>
+        <span>•</span>
+        <span>Los Angeles, CA</span>
+    </div>
+
+    <!-- Site Header -->
+    <header class="site-header" id="siteHeader">
+        <div class="container nav-wrapper">
+            <a href="#home" class="logo">
+                Clean Cut
+            </a>
+
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="#home" class="active">Home</a>
+                <a href="#services">Services</a>
+                <a href="#gallery">Our Work</a>
+                <a href="#why-choose-us">Why Choose Us</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+        <a href="#home" onclick="closeMobileMenu()">Home</a>
+        <a href="#services" onclick="closeMobileMenu()">Services</a>
+        <a href="#gallery" onclick="closeMobileMenu()">Our Work</a>
+        <a href="#why-choose-us" onclick="closeMobileMenu()">Why Choose Us</a>
+        <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+        <a href="#contact" class="btn btn-primary" onclick="closeMobileMenu()">Request an Estimate</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home" aria-label="Hero section">
+        <div class="hero-inner">
+            <div class="hero-overlay"></div>
+            <div class="hero-content reveal">
+                <p class="eyebrow">Los Angeles · Professional Landscaping</p>
+                <h1 class="display-heading">Thoughtful Landscaping.<br>Beautiful Outdoor Spaces.</h1>
+                <p class="body-copy">
+                    Bringing care, attention to detail, and a fresh perspective to outdoor spaces in Los Angeles.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Request an Estimate</a>
+                    <a href="#gallery" class="btn btn-outline">Explore Our Work</a>
+                </div>
+            </div>
+            <div class="hero-image reveal">
+                <img src="images/garden-hero.jpg" alt="Residential garden with a landscaped outdoor space" loading="eager">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services" aria-label="Services">
+        <div class="container">
+            <div class="services-header">
+                <p class="eyebrow">What We Offer</p>
+                <h2 class="display-heading">Landscaping Services</h2>
+            </div>
+            <div class="services-grid">
+                <article class="service-card reveal">
+                    <h3>Lawn Care</h3>
+                    <p>Ask about lawn care options for your outdoor space.</p>
+                </article>
+                <article class="service-card reveal">
+                    <h3>Garden Maintenance</h3>
+                    <p>Discuss garden care and maintenance options.</p>
+                </article>
+                <article class="service-card reveal">
+                    <h3>Yard Cleanup</h3>
+                    <p>Ask about clearing and refreshing your outdoor space.</p>
+                </article>
+                <article class="service-card reveal">
+                    <h3>Hedge & Shrub Trimming</h3>
+                    <p>Explore options for keeping outdoor greenery neat and cared for.</p>
+                </article>
+                <article class="service-card reveal">
+                    <h3>Garden Bed Installation</h3>
+                    <p>Discuss ideas for refreshing garden beds and planting areas.</p>
+                </article>
+                <article class="service-card reveal">
+                    <h3>General Landscaping</h3>
+                    <p>Get in touch to discuss your landscaping project.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us" id="why-choose-us" aria-label="Why Choose Us">
+        <div class="container why-choose-inner">
+            <div class="why-choose-image-wrapper reveal">
+                <img src="images/garden-lawn.jpg" alt="Green garden with mature planting" class="why-choose-image">
+            </div>
+            <div class="why-choose-content reveal">
+                <p class="eyebrow">Our Values</p>
+                <h2 class="display-heading">Why Choose Clean Cut Landscaping?</h2>
+                <p class="body-copy">
+                    We believe great landscaping is about creating outdoor spaces that are functional, sustainable, and enjoyable.
+                </p>
+                <div class="features-list">
+                    <div class="feature-item">
+                        <div class="feature-bullet"></div>
+                        <div class="feature-text">Attention to Detail</div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-bullet"></div>
+                        <div class="feature-text">Friendly Service</div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-bullet"></div>
+                        <div class="feature-text">Dependable Communication</div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-bullet"></div>
+                        <div class="feature-text">Care for Every Space</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery / Our Work Section -->
+    <section class="gallery" id="gallery" aria-label="Gallery">
+        <div class="container">
+            <div class="gallery-header">
+                <p class="eyebrow">A Few Ideas</p>
+                <h2 class="display-heading">Outdoor Inspiration</h2>
+            </div>
+            <div class="gallery-grid">
+                <figure class="gallery-item reveal">
+                    <img src="images/stone-path.jpg" alt="Manicured lawn" loading="lazy">
+                </figure>
+                <figure class="gallery-item reveal">
+                    <img src="images/outdoor-seating.jpg" alt="Garden beds" loading="lazy">
+                </figure>
+                <figure class="gallery-item reveal">
+                    <img src="images/garden-beds.jpg" alt="Clean yard" loading="lazy">
+                </figure>
+                <figure class="gallery-item reveal">
+                    <img src="images/patio-landscape.jpg" alt="Landscaping crew" loading="lazy">
+                </figure>
+                <figure class="gallery-item reveal">
+                    <img src="images/garden-lawn.jpg" alt="Outdoor space" loading="lazy">
+                </figure>
+                <figure class="gallery-item reveal">
+                    <img src="images/stone-path.jpg" alt="Residential landscaping" loading="lazy">
+                </figure>
+            </div>
+            <p class="image-note">Illustrative photography only. Replace with the company’s own project photos before publishing.</p>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews" aria-label="Reviews">
+        <div class="container">
+            <div class="reviews-header">
+                <p class="eyebrow">A Better Outdoor Space Starts Here</p>
+                <h2 class="display-heading">Make More of Your Outdoor Space.</h2>
+            </div>
+            <div class="review-summary" style="max-width:680px;margin:0 auto;">
+                <p>Good outdoor spaces start with a clear plan and thoughtful care. Tell us what you would like to improve, and start a conversation about your project.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact" aria-label="Contact">
+        <div class="container contact-inner">
+            <div class="contact-info reveal">
+                <p class="eyebrow">Get In Touch</p>
+                <h2 class="display-heading">Request an Estimate</h2>
+                <p class="body-copy">
+                    Have an outdoor project in mind? Get in touch to discuss what you are looking for.
+                </p>
+                <div class="contact-placeholder">
+                    <strong>Let’s talk about your project.</strong>
+                    This demo is ready for the business’s verified phone number, email address, service area, and a connected estimate-request form. Add those details with the owner’s approval before publishing.
+                </div>
+            </div>
+            <div class="contact-placeholder reveal">
+                <strong>Los Angeles landscaping</strong>
+                Confirm the company’s service area and preferred contact details with the owner before publishing this section.
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" aria-label="Footer">
+        <div class="container footer-inner">
+            <nav class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#gallery">Our Work</a>
+                <a href="#why-choose-us">Why Choose Us</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <p class="footer-copyright">© 2026 Clean Cut Landscaping · Website concept</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu
+        function toggleMobileMenu() {
+            const menuToggle = document.getElementById('menuToggle');
+            const mobileNav = document.getElementById('mobileNav');
+            menuToggle.classList.toggle('active');
+            mobileNav.classList.toggle('active');
+            menuToggle.setAttribute('aria-expanded', mobileNav.classList.contains('active') ? 'true' : 'false');
+        }
+
+        function closeMobileMenu() {
+            const menuToggle = document.getElementById('menuToggle');
+            const mobileNav = document.getElementById('mobileNav');
+            menuToggle.classList.remove('active');
+            mobileNav.classList.remove('active');
+            menuToggle.setAttribute('aria-expanded', 'false');
+        }
+
+        document.getElementById('menuToggle').addEventListener('click', toggleMobileMenu);
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') closeMobileMenu();
+        });
+
+        // Scroll Effect
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('siteHeader');
+            if (window.scrollY > 10) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        closeMobileMenu();
+                        window.scrollTo({
+                            top: target.offsetTop - 88,
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
